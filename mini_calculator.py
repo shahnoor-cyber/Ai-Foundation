@@ -1,0 +1,7 @@
+a=int(input("enter the first no: "))
+b=int(input("enter the second no: "))
+print("sum",a+b)
+print("difference",a-b)
+print("product", a*b)
+print("division",a/b)
+print("is the first greater", a>b)
